@@ -1,0 +1,40 @@
+/* ================== Container ================== */
+.add-project-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  max-width: 400px;
+}
+
+/* ================== Inputs & Textarea ================== */
+.add-project-form input,
+.add-project-form textarea {
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+/* ================== Textarea Specific ================== */
+.add-project-form textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+/* ================== Add Button ================== */
+.add-project-form .add-btn {
+  align-self: flex-start;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 6px;
+  background: #0077cc;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+/* ================== Add Button Hover ================== */
+.add-project-form .add-btn:hover {
+  background: #005fa3;
+}
